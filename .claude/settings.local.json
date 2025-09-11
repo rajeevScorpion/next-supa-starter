@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__supabase__get_logs",
+      "mcp__supabase__list_tables",
+      "mcp__supabase__get_project_url",
+      "mcp__supabase__get_anon_key",
+      "Bash(npm run supabase:status:*)",
+      "Bash(curl:*)",
+      "Bash(set:*)",
+      "Bash(dir)",
+      "Bash(npm run dev:*)",
+      "mcp__supabase__apply_migration",
+      "Bash(npx supabase:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "github",
+    "vercel",
+    "supabase",
+    "shadcn"
+  ]
+}
